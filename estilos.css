@@ -377,7 +377,7 @@ html:not(.js) .paso .paso__numero { background: var(--acento); color: var(--noch
   .hero { padding: 56px var(--lado) 80px; }
   .hero__int { flex-direction: column; align-items: stretch; gap: 56px; }
   .hero__visual { width: 100%; height: 520px; }
-  .hero__lamina img { width: auto; height: 62%; }
+  .hero__lamina img { width: auto; height: 310px; }
   .flota--celeste { top: 38px; right: 16px; }
   .flota--blanca { left: 16px; bottom: 56px; }
   .rubros { padding: 56px var(--lado) 24px; }
@@ -408,6 +408,7 @@ html:not(.js) .paso .paso__numero { background: var(--acento); color: var(--noch
   .hero { padding: 40px var(--lado) 64px; border-radius: 0 0 32px 32px; }
   .hero__visual { height: 440px; }
   .hero__lamina { border-radius: 24px; }
+  .hero__lamina img { height: 200px; margin: 44px 70px 0 0; }
   .flota--celeste { width: 190px; top: 16px; right: 12px; }
   .flota--blanca { left: 12px; bottom: 16px; }
   .rubros { padding: 48px var(--lado) 16px; }
