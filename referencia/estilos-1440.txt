@@ -1,0 +1,777 @@
+﻿innerWidth=1440
+body 0,0 1425x9825 bg:rgb(242, 244, 240)
+div 0,0 1425x9825 bg:rgb(242, 244, 240)
+div 0,0 1425x84 [Navigation] pos:sticky
+nav 0,0 1425x84 [Desktop] bg:rgb(13, 42, 31) p:0px 40px
+div 40,24 146x36 [Logo Row]
+a 40,24 146x36 [Logo] gap:10px
+div 40,24 36x36 [Mark] bg:rgb(213, 245, 123) br:11px
+svg 48,32 20x20
+div 86,32 100x20 [Wordmark]
+span 86,30 100x25 "LAWYER" General Sans 20px/20px w600 ls2.8px rgb(255, 255, 255)
+div 418,20 515x45 [Links] bg:rgba(255, 255, 255, 0.04) br:100px p:14px 28px gap:30px
+div 446,34 40x17 [Home]
+a 446,34 40x17
+span 446,34 40x17 "Home" Inter 14px/16.8px w500 lsnormal rgb(213, 245, 123)
+div 515,34 40x17 [About]
+a 515,34 40x17
+span 515,34 40x17 "About" Inter 14px/16.8px w500 lsnormal rgba(255, 255, 255, 0.68)
+div 586,34 58x17 [Services]
+a 586,34 58x17
+span 586,34 58x17 "Services" Inter 14px/16.8px w500 lsnormal rgba(255, 255, 255, 0.68)
+div 674,34 65x17 [Our Team]
+a 674,34 65x17
+span 674,34 65x17 "Our Team" Inter 14px/16.8px w500 lsnormal rgba(255, 255, 255, 0.68)
+div 769,34 53x17 [Insights]
+a 769,34 53x17
+span 769,34 53x17 "Insights" Inter 14px/16.8px w500 lsnormal rgba(255, 255, 255, 0.68)
+div 852,34 53x17 [Contact]
+a 852,34 53x17
+span 852,34 53x17 "Contact" Inter 14px/16.8px w500 lsnormal rgba(255, 255, 255, 0.68)
+div 1164,18 220x48 [CTA]
+a 1164,18 220x48 [Primary] bg:rgb(213, 245, 123) br:100px sh:rgba(13, 42, 31, 0.1) 0px 1px 2px 0px p:6px 6px 6px 22px gap:14px
+div 1186,35 142x15 [Label]
+span 1186,32 142x18 "Book a Consultation" Inter 15px/15px w600 ls-0.15px rgb(13, 42, 31)
+div 1343,24 36x36 [Badge] bg:rgb(13, 42, 31) br:100px
+div 1357,38 8x8 [Dot] bg:rgb(213, 245, 123) br:100px
+header 0,84 1425x756 [Hero] bg:rgb(13, 42, 31) br:0px 0px 44px 44px p:72px 40px 104px
+div 0,84 1425x756 [Grid Pattern]
+svg 0,84 1425x756
+div 805,-76 820x720 [Glow] bi:radial-gradient(50% 50%, rgba(213, 245, 123, 0.2) 0%, rgba(213, 245, 123, 0) 100%)
+div 112,156 1200x580 [Container] gap:64px
+div 112,212 656x468 [Content] gap:28px
+div 112,212 336x30 [Eyebrow]
+div 112,212 336x30 [On Dark] bg:rgb(24, 57, 44) br:100px p:8px 14px gap:8px
+div 126,224 6x6 [Dot] bg:rgb(213, 245, 123) br:100px
+div 140,220 294x14 [Text]
+p 140,220 294x14 "Clear advice. Confident decisions." Inter 12px/14.4px w600 ls1.68px rgb(213, 245, 123) uppercase
+h1 112,270 656x141 "Legal guidance for the moments that matter." General Sans 68px/70.72px w500 ls-2.38px rgb(255, 255, 255)
+p 112,440 540x86 "From business decisions to personal challenges, we help you understand" Inter 18px/28.8px w400 ls-0.36px rgba(255, 255, 255, 0.68)
+div 112,554 656x56 [Actions] p:8px 0px 0px gap:12px
+div 112,562 220x48 [Button]
+a 112,562 220x48 [Primary] bg:rgb(213, 245, 123) br:100px sh:rgba(13, 42, 31, 0.1) 0px 1px 2px 0px p:6px 6px 6px 22px gap:14px
+div 134,579 142x15 [Label]
+span 134,576 142x18 "Book a Consultation" Inter 15px/15px w600 ls-0.15px rgb(13, 42, 31)
+div 291,568 36x36 [Badge] bg:rgb(13, 42, 31) br:100px
+div 305,582 8x8 [Dot] bg:rgb(213, 245, 123) br:100px
+div 345,562 227x48 [Button]
+a 345,562 227x48 [Outline Light] bg:rgb(24, 58, 45) br:100px p:6px 6px 6px 22px gap:14px
+div 367,579 149x15 [Label]
+span 367,576 149x18 "Explore Our Services" Inter 15px/15px w600 ls-0.15px rgb(255, 255, 255)
+div 530,568 36x36 [Badge] bg:rgba(255, 255, 255, 0.12) br:100px
+div 544,582 8x8 [Dot] bg:rgb(213, 245, 123) br:100px
+div 112,638 656x42 [Trust Note] p:20px 0px 0px gap:10px 22px
+div 112,658 131x22 [Practical advice] gap:8px
+div 112,659 20x20 [Check] bg:rgb(213, 245, 123) br:100px
+svg 116,663 12x12
+p 140,658 103x22 "Practical advice" Inter 14px/21.7px w400 ls-0.28px rgba(255, 255, 255, 0.68)
+div 265,658 144x22 [Personal attention] gap:8px
+div 265,659 20x20 [Check] bg:rgb(213, 245, 123) br:100px
+svg 269,663 12x12
+p 293,658 116x22 "Personal attention" Inter 14px/21.7px w400 ls-0.28px rgba(255, 255, 255, 0.68)
+div 431,658 159x22 [A clear path forward] gap:8px
+div 431,659 20x20 [Check] bg:rgb(213, 245, 123) br:100px
+svg 435,663 12x12
+p 459,658 131x22 "A clear path forward" Inter 14px/21.7px w400 ls-0.28px rgba(255, 255, 255, 0.68)
+div 832,156 480x580 [Visual]
+div 832,156 480x580 [Photo] br:32px
+img 832,156 480x580 br:32px fit:cover
+div 804,595 278x76 [Floating Card] bg:rgb(255, 255, 255) br:20px sh:rgba(0, 0, 0, 0.35) 0px 24px 48px -12px p:14px 20px 14px 14px gap:14px tf:matrix(1, 0, 0, 1, 0, -9.3902)
+div 818,611 44x44 [Icon] bg:rgb(238, 249, 207) br:14px
+svg 829,622 22x22
+div 876,609 186x48 [Text] gap:2px
+p 876,609 137x24 "Initial Consultation" Inter 16px/24px w500 ls-0.32px rgb(15, 27, 21)
+p 876,635 186x22 "45 minutes · Clear next steps" Inter 14px/21.7px w400 ls-0.28px rgb(92, 104, 98)
+div 1096,204 220x144 [Floating Card] bg:rgb(213, 245, 123) br:20px sh:rgba(0, 0, 0, 0.35) 0px 24px 48px -12px p:18px 20px gap:10px
+svg 1116,222 24x24
+h4 1116,256 180x74 "Your options, explained in plain language." General Sans 19px/24.7px w500 ls-0.19px rgb(15, 27, 21)
+div 0,840 1425x202 [Trusted By] p:72px 40px 40px
+div 112,912 1200x90 [Container] gap:32px
+p 112,912 1200x22 "Supporting people and businesses with thoughtful legal guidance." Inter 14px/21.7px w400 ls-0.28px rgb(92, 104, 98) center
+div 112,966 1200x36 [Logo Ticker] p:6px 0px gap:72px mask:linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 88%, rgba(0, 0, 0, 0) 100%)
+div 2478,972 198x24 [Northline Group] gap:10px
+svg 2478,972 24x24
+span 2512,970 164x28 "Northline Group" General Sans 22px/22px w600 ls-0.44px rgb(92, 104, 98)
+div 163,972 210x24 [Haven Properties] gap:10px
+svg 163,972 24x24
+span 197,970 176x28 "Haven Properties" General Sans 22px/22px w600 ls-0.44px rgb(92, 104, 98)
+div 445,972 155x24 [Atlas Works] gap:10px
+svg 445,972 24x24
+span 479,970 121x28 "Atlas Works" General Sans 22px/22px w600 ls-0.44px rgb(92, 104, 98)
+div 672,972 154x24 [Cedar & Co.] gap:10px
+svg 672,972 24x24
+span 706,970 120x28 "Cedar & Co." General Sans 22px/22px w600 ls-0.44px rgb(92, 104, 98)
+div 898,972 216x24 [Meridian Partners] gap:10px
+svg 898,972 24x24
+span 932,970 182x28 "Meridian Partners" General Sans 22px/22px w600 ls-0.44px rgb(92, 104, 98)
+div 1186,972 198x24 [Northline Group] gap:10px
+svg 1186,972 24x24
+span 1220,970 164x28 "Northline Group" General Sans 22px/22px w600 ls-0.44px rgb(92, 104, 98)
+div 1455,972 210x24 [Haven Properties] gap:10px
+svg 1455,972 24x24
+span 1489,970 176x28 "Haven Properties" General Sans 22px/22px w600 ls-0.44px rgb(92, 104, 98)
+div 1737,972 155x24 [Atlas Works] gap:10px
+svg 1737,972 24x24
+span 1771,970 121x28 "Atlas Works" General Sans 22px/22px w600 ls-0.44px rgb(92, 104, 98)
+div 1964,972 154x24 [Cedar & Co.] gap:10px
+svg 1964,972 24x24
+span 1998,970 120x28 "Cedar & Co." General Sans 22px/22px w600 ls-0.44px rgb(92, 104, 98)
+div 2190,972 216x24 [Meridian Partners] gap:10px
+svg 2190,972 24x24
+span 2224,970 182x28 "Meridian Partners" General Sans 22px/22px w600 ls-0.44px rgb(92, 104, 98)
+div 0,1042 1425x819 [About Preview] p:112px 40px
+div 112,1154 1200x595 [Container] gap:72px
+div 112,1181 564x540 [Visual]
+div 112,1181 564x540 [Photo] br:32px
+img 112,1181 564x540 br:32px fit:cover
+div 392,1594 260x104 [Floating Card] bg:rgb(13, 42, 31) br:22px sh:rgba(13, 42, 31, 0.5) 0px 24px 48px -16px p:20px 22px gap:6px
+p 414,1614 216x14 "We listen first" Inter 12px/14.4px w600 ls1.68px rgb(213, 245, 123) uppercase
+p 414,1634 216x43 "Then we explain the details and build a practical path forward." Inter 14px/21.7px w400 ls-0.28px rgba(255, 255, 255, 0.68)
+div 748,1154 564x595 [Content] gap:32px
+div 748,1154 564x287 [Heading] gap:18px
+div 748,1154 168x30 [Eyebrow]
+div 748,1154 168x30 [On Light] bg:rgb(255, 255, 255) br:100px p:8px 14px gap:8px
+div 762,1166 6x6 [Dot] bg:rgb(28, 69, 53) br:100px
+div 776,1162 126x14 [Text]
+p 776,1162 126x14 "About the Firm" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+h2 748,1202 564x106 "A thoughtful approach to every legal challenge." General Sans 48px/52.8px w500 ls-1.44px rgb(15, 27, 21)
+p 748,1326 564x115 "Legal matters can feel complicated. We make the process easier to navi" Inter 18px/28.8px w400 ls-0.36px rgb(92, 104, 98)
+div 748,1473 564x196 [Feature Points] gap:14px
+div 748,1473 564x56 [Advice built around your needs] bg:rgb(255, 255, 255) br:18px p:14px 18px gap:14px
+div 766,1487 28x28 [Check] bg:rgb(13, 42, 31) br:100px
+svg 773,1494 14x14
+p 808,1489 486x24 "Advice built around your needs" Inter 16px/24px w500 ls-0.32px rgb(15, 27, 21)
+div 748,1543 564x56 [Clear communication at every stage] bg:rgb(255, 255, 255) br:18px p:14px 18px gap:14px
+div 766,1557 28x28 [Check] bg:rgb(13, 42, 31) br:100px
+svg 773,1564 14x14
+p 808,1559 486x24 "Clear communication at every stage" Inter 16px/24px w500 ls-0.32px rgb(15, 27, 21)
+div 748,1613 564x56 [Careful, considered representation] bg:rgb(255, 255, 255) br:18px p:14px 18px gap:14px
+div 766,1627 28x28 [Check] bg:rgb(13, 42, 31) br:100px
+svg 773,1634 14x14
+p 808,1629 486x24 "Careful, considered representation" Inter 16px/24px w500 ls-0.32px rgb(15, 27, 21)
+div 748,1701 230x48 [Button]
+a 748,1701 230x48 [Dark] bg:rgb(13, 42, 31) br:100px sh:rgba(13, 42, 31, 0.1) 0px 1px 2px 0px p:6px 6px 6px 22px gap:14px
+div 770,1717 152x15 [Label]
+span 770,1715 152x18 "Get to Know Our Firm" Inter 15px/15px w600 ls-0.15px rgb(255, 255, 255)
+div 936,1707 36x36 [Badge] bg:rgb(213, 245, 123) br:100px
+div 950,1721 8x8 [Dot] bg:rgb(13, 42, 31) br:100px
+div 0,1861 1425x1186 [Practice Areas] p:40px 40px 112px
+div 112,1901 1200x1034 [Container] gap:56px
+div 112,1901 1200x230 [Header]
+div 112,1901 720x230 [Heading] gap:18px
+div 112,1901 169x30 [Eyebrow]
+div 112,1901 169x30 [On Light] bg:rgb(255, 255, 255) br:100px p:8px 14px gap:8px
+div 126,1913 6x6 [Dot] bg:rgb(28, 69, 53) br:100px
+div 140,1909 127x14 [Text]
+p 140,1909 127x14 "Practice Areas" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+h2 112,1949 720x106 "Legal support shaped around your needs." General Sans 48px/52.8px w500 ls-1.44px rgb(15, 27, 21)
+p 112,2073 720x58 "Whether you’re protecting a business, resolving a personal matter, or " Inter 18px/28.8px w400 ls-0.36px rgb(92, 104, 98)
+div 1111,2083 201x48 [Button]
+a 1111,2083 201x48 [Outline Dark] bg:rgb(255, 255, 255) br:100px p:6px 6px 6px 22px gap:14px
+div 1133,2099 123x15 [Label]
+span 1133,2097 123x18 "View All Services" Inter 15px/15px w600 ls-0.15px rgb(13, 42, 31)
+div 1270,2089 36x36 [Badge] bg:rgba(13, 42, 31, 0.07) br:100px
+div 1284,2103 8x8 [Dot] bg:rgb(28, 69, 53) br:100px
+div 112,2187 1200x749 [Grid] gap:20px
+div 112,2187 285x364 [Card/Service]
+a 112,2187 285x364 [Default] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:28px
+div 140,2215 229x252 [Content] gap:24px
+div 140,2215 56x56 [Icon Box] bg:rgb(238, 249, 207) br:16px
+svg 155,2230 26x26
+div 140,2295 229x172 [Text] gap:10px
+div 140,2295 229x60 [Title]
+h3 140,2295 229x60 "Business & Corporate Law" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 140,2365 229x102 [Description]
+p 140,2365 229x102 "Practical legal support for contracts, company matters, business relat" Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 140,2467 151x56 [Link] p:28px 0px 0px gap:10px
+div 140,2501 113x15 [Label]
+span 140,2499 113x18 "Explore Service" Inter 15px/15px w600 lsnormal rgb(28, 69, 53)
+div 264,2495 28x28 [Badge] bg:rgb(13, 42, 31) br:100px
+div 275,2506 6x6 [Dot] bg:rgb(213, 245, 123) br:100px
+div 417,2187 285x364 [Card/Service]
+a 417,2187 285x364 [Default] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:28px
+div 445,2215 229x222 [Content] gap:24px
+div 445,2215 56x56 [Icon Box] bg:rgb(238, 249, 207) br:16px
+svg 460,2230 26x26
+div 445,2295 229x142 [Text] gap:10px
+div 445,2295 229x30 [Title]
+h3 445,2295 229x30 "Family & Divorce Law" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 445,2335 229x102 [Description]
+p 445,2335 229x102 "Considered guidance through separation, family arrangements, and other" Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 445,2467 151x56 [Link] p:28px 0px 0px gap:10px
+div 445,2501 113x15 [Label]
+span 445,2499 113x18 "Explore Service" Inter 15px/15px w600 lsnormal rgb(28, 69, 53)
+div 569,2495 28x28 [Badge] bg:rgb(13, 42, 31) br:100px
+div 580,2506 6x6 [Dot] bg:rgb(213, 245, 123) br:100px
+div 722,2187 285x364 [Card/Service]
+a 722,2187 285x364 [Default] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:28px
+div 750,2215 229x197 [Content] gap:24px
+div 750,2215 56x56 [Icon Box] bg:rgb(238, 249, 207) br:16px
+svg 765,2230 26x26
+div 750,2295 229x117 [Text] gap:10px
+div 750,2295 229x30 [Title]
+h3 750,2295 229x30 "Civil Litigation" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 750,2335 229x77 [Description]
+p 750,2335 229x77 "Clear advice and structured representation when disputes require a for" Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 750,2467 151x56 [Link] p:28px 0px 0px gap:10px
+div 750,2501 113x15 [Label]
+span 750,2499 113x18 "Explore Service" Inter 15px/15px w600 lsnormal rgb(28, 69, 53)
+div 874,2495 28x28 [Badge] bg:rgb(13, 42, 31) br:100px
+div 885,2506 6x6 [Dot] bg:rgb(213, 245, 123) br:100px
+div 1027,2187 285x364 [Card/Service]
+a 1027,2187 285x364 [Default] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:28px
+div 1055,2215 229x197 [Content] gap:24px
+div 1055,2215 56x56 [Icon Box] bg:rgb(238, 249, 207) br:16px
+svg 1070,2230 26x26
+div 1055,2295 229x117 [Text] gap:10px
+div 1055,2295 229x30 [Title]
+h3 1055,2295 229x30 "Criminal Defense" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 1055,2335 229x77 [Description]
+p 1055,2335 229x77 "Support in understanding the process, your rights, and the options ava" Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 1055,2467 151x56 [Link] p:28px 0px 0px gap:10px
+div 1055,2501 113x15 [Label]
+span 1055,2499 113x18 "Explore Service" Inter 15px/15px w600 lsnormal rgb(28, 69, 53)
+div 1179,2495 28x28 [Badge] bg:rgb(13, 42, 31) br:100px
+div 1190,2506 6x6 [Dot] bg:rgb(213, 245, 123) br:100px
+div 112,2571 285x364 [Card/Service]
+a 112,2571 285x364 [Default] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:28px
+div 140,2599 229x252 [Content] gap:24px
+div 140,2599 56x56 [Icon Box] bg:rgb(238, 249, 207) br:16px
+svg 155,2614 26x26
+div 140,2679 229x172 [Text] gap:10px
+div 140,2679 229x60 [Title]
+h3 140,2679 229x60 "Real Estate & Property" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 140,2749 229x102 [Description]
+p 140,2749 229x102 "Help with property transactions, lease matters, ownership questions, a" Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 140,2851 151x56 [Link] p:28px 0px 0px gap:10px
+div 140,2886 113x15 [Label]
+span 140,2883 113x18 "Explore Service" Inter 15px/15px w600 lsnormal rgb(28, 69, 53)
+div 264,2879 28x28 [Badge] bg:rgb(13, 42, 31) br:100px
+div 275,2890 6x6 [Dot] bg:rgb(213, 245, 123) br:100px
+div 417,2571 285x364 [Card/Service]
+a 417,2571 285x364 [Default] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:28px
+div 445,2599 229x227 [Content] gap:24px
+div 445,2599 56x56 [Icon Box] bg:rgb(238, 249, 207) br:16px
+svg 460,2614 26x26
+div 445,2679 229x147 [Text] gap:10px
+div 445,2679 229x60 [Title]
+h3 445,2679 229x60 "Wills & Estate Planning" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 445,2749 229x77 [Description]
+p 445,2749 229x77 "Plan ahead with documents and decisions designed to reflect your wishe" Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 445,2851 151x56 [Link] p:28px 0px 0px gap:10px
+div 445,2886 113x15 [Label]
+span 445,2883 113x18 "Explore Service" Inter 15px/15px w600 lsnormal rgb(28, 69, 53)
+div 569,2879 28x28 [Badge] bg:rgb(13, 42, 31) br:100px
+div 580,2890 6x6 [Dot] bg:rgb(213, 245, 123) br:100px
+div 722,2571 285x364 [Card/Service]
+a 722,2571 285x364 [Default] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:28px
+div 750,2599 229x252 [Content] gap:24px
+div 750,2599 56x56 [Icon Box] bg:rgb(238, 249, 207) br:16px
+svg 765,2614 26x26
+div 750,2679 229x172 [Text] gap:10px
+div 750,2679 229x60 [Title]
+h3 750,2679 229x60 "Employment & Workplace" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 750,2749 229x102 [Description]
+p 750,2749 229x102 "Guidance for employers and employees navigating workplace rights and o" Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 750,2851 151x56 [Link] p:28px 0px 0px gap:10px
+div 750,2886 113x15 [Label]
+span 750,2883 113x18 "Explore Service" Inter 15px/15px w600 lsnormal rgb(28, 69, 53)
+div 874,2879 28x28 [Badge] bg:rgb(13, 42, 31) br:100px
+div 885,2890 6x6 [Dot] bg:rgb(213, 245, 123) br:100px
+div 1027,2571 285x364 [Card/Service]
+a 1027,2571 285x364 [Default] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:28px
+div 1055,2599 229x197 [Content] gap:24px
+div 1055,2599 56x56 [Icon Box] bg:rgb(238, 249, 207) br:16px
+svg 1070,2614 26x26
+div 1055,2679 229x117 [Text] gap:10px
+div 1055,2679 229x30 [Title]
+h3 1055,2679 229x30 "Intellectual Property" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 1055,2719 229x77 [Description]
+p 1055,2719 229x77 "Support for protecting creative work, brands, and other valuable busin" Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 1055,2851 151x56 [Link] p:28px 0px 0px gap:10px
+div 1055,2886 113x15 [Label]
+span 1055,2883 113x18 "Explore Service" Inter 15px/15px w600 lsnormal rgb(28, 69, 53)
+div 1179,2879 28x28 [Badge] bg:rgb(13, 42, 31) br:100px
+div 1190,2890 6x6 [Dot] bg:rgb(213, 245, 123) br:100px
+div 0,3047 1425x654 [Our Process] p:0px 40px
+div 112,3047 1200x654 [Container] bg:rgb(13, 42, 31) br:40px p:88px 56px gap:56px
+div 112,3047 1200x654 [Grid Pattern]
+svg 112,3047 1200x654
+div 168,3135 1088x154 [Header]
+div 168,3135 640x154 [Heading] gap:18px
+div 168,3135 146x30 [Eyebrow]
+div 168,3135 146x30 [On Dark] bg:rgb(24, 57, 44) br:100px p:8px 14px gap:8px
+div 182,3148 6x6 [Dot] bg:rgb(213, 245, 123) br:100px
+div 196,3143 104x14 [Text]
+p 196,3143 104x14 "Our Process" Inter 12px/14.4px w600 ls1.68px rgb(213, 245, 123) uppercase
+h2 168,3184 640x106 "A clear process. A more confident next step." General Sans 48px/52.8px w500 ls-1.44px rgb(255, 255, 255)
+p 916,3238 340x51 "Four steps that keep you informed, from the first conversation to the " Inter 16px/25.6px w400 ls-0.32px rgba(255, 255, 255, 0.68)
+div 168,3345 1088x268 [Grid] gap:20px
+div 168,3345 257x268 [Card/Step]
+div 168,3345 257x268 [Dark] bg:rgb(20, 53, 40) br:24px p:28px gap:40px
+div 196,3373 201x30 [Top] gap:16px
+div 196,3373 46x30 [Number] bg:rgb(213, 245, 123) br:100px p:8px 14px
+div 210,3381 18x14 [Number]
+span 210,3380 18x17 "01" Inter 14px/14px w600 lsnormal rgb(13, 42, 31)
+div 196,3443 201x117 [Text] gap:10px
+div 196,3443 201x30 [Title]
+h3 196,3443 201x30 "Listen" General Sans 24px/30px w500 ls-0.36px rgb(255, 255, 255)
+div 196,3483 201x77 [Description]
+p 196,3483 201x77 "We start by understanding your situation, priorities, and immediate co" Inter 16px/25.6px w400 ls-0.32px rgba(255, 255, 255, 0.68)
+div 445,3345 257x268 [Card/Step]
+div 445,3345 257x268 [Dark] bg:rgb(20, 53, 40) br:24px p:28px gap:40px
+div 473,3373 201x30 [Top] gap:16px
+div 473,3373 46x30 [Number] bg:rgb(213, 245, 123) br:100px p:8px 14px
+div 487,3381 18x14 [Number]
+span 487,3380 18x17 "02" Inter 14px/14px w600 lsnormal rgb(13, 42, 31)
+div 473,3443 201x142 [Text] gap:10px
+div 473,3443 201x30 [Title]
+h3 473,3443 201x30 "Assess" General Sans 24px/30px w500 ls-0.36px rgb(255, 255, 255)
+div 473,3483 201x102 [Description]
+p 473,3483 201x102 "We review the details, identify relevant issues, and explain possible " Inter 16px/25.6px w400 ls-0.32px rgba(255, 255, 255, 0.68)
+div 722,3345 257x268 [Card/Step]
+div 722,3345 257x268 [Dark] bg:rgb(20, 53, 40) br:24px p:28px gap:40px
+div 750,3373 201x30 [Top] gap:16px
+div 750,3373 46x30 [Number] bg:rgb(213, 245, 123) br:100px p:8px 14px
+div 764,3381 18x14 [Number]
+span 764,3380 18x17 "03" Inter 14px/14px w600 lsnormal rgb(13, 42, 31)
+div 750,3443 201x142 [Text] gap:10px
+div 750,3443 201x30 [Title]
+h3 750,3443 201x30 "Plan" General Sans 24px/30px w500 ls-0.36px rgb(255, 255, 255)
+div 750,3483 201x102 [Description]
+p 750,3483 201x102 "Together, we define a practical approach and clarify responsibilities," Inter 16px/25.6px w400 ls-0.32px rgba(255, 255, 255, 0.68)
+div 999,3345 257x268 [Card/Step]
+div 999,3345 257x268 [Dark] bg:rgb(20, 53, 40) br:24px p:28px gap:40px
+div 1027,3373 201x30 [Top] gap:16px
+div 1027,3373 46x30 [Number] bg:rgb(213, 245, 123) br:100px p:8px 14px
+div 1041,3381 18x14 [Number]
+span 1041,3380 18x17 "04" Inter 14px/14px w600 lsnormal rgb(13, 42, 31)
+div 1027,3443 201x142 [Text] gap:10px
+div 1027,3443 201x30 [Title]
+h3 1027,3443 201x30 "Act" General Sans 24px/30px w500 ls-0.36px rgb(255, 255, 255)
+div 1027,3483 201x102 [Description]
+p 1027,3483 201x102 "We work through the agreed plan and keep you informed as the matter pr" Inter 16px/25.6px w400 ls-0.32px rgba(255, 255, 255, 0.68)
+div 0,3702 1425x721 [Client Feedback] p:112px 40px
+div 112,3814 1200x497 [Container] gap:56px
+div 352,3814 720x101 [Heading] gap:18px
+div 624,3814 177x30 [Eyebrow]
+div 624,3814 177x30 [On Light] bg:rgb(255, 255, 255) br:100px p:8px 14px gap:8px
+div 638,3826 6x6 [Dot] bg:rgb(28, 69, 53) br:100px
+div 652,3822 135x14 [Text]
+p 652,3822 135x14 "Client Feedback" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+h2 352,3862 720x53 "Experiences shared by clients" General Sans 48px/52.8px w500 ls-1.44px rgb(15, 27, 21) center
+div 112,3971 1200x340 [Grid] gap:20px
+div 112,3971 387x340 [Card/Testimonial]
+div 112,3971 387x340 [Default] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:32px
+div 144,4003 323x188 [Quote] gap:24px
+div 144,4003 44x44 [Quote Mark] bg:rgb(13, 42, 31) br:100px
+svg 156,4015 20x20
+div 144,4071 323x120 [Text]
+p 144,4071 323x120 "“The team explained each step in plain language and helped me understa" General Sans 20px/30px w400 ls-0.2px rgb(15, 27, 21)
+div 144,4207 323x72 [Person] p:24px 0px 0px gap:14px
+div 144,4233 44x44 [Avatar] bg:rgb(238, 249, 207) br:100px
+div 156,4248 21x14 [Initials]
+span 156,4246 21x17 "JM" Inter 14px/14px w600 lsnormal rgb(13, 42, 31)
+div 202,4231 265x48 [Name] gap:2px
+div 202,4231 265x24 [Name]
+p 202,4231 265x24 "Jordan M." Inter 16px/24px w500 ls-0.32px rgb(15, 27, 21)
+div 202,4257 265x22 [Role]
+p 202,4257 265x22 "Individual Client" Inter 14px/21.7px w400 ls-0.28px rgb(92, 104, 98)
+div 519,3971 387x340 [Card/Testimonial]
+div 519,3971 387x340 [Default] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:32px
+div 551,4003 323x188 [Quote] gap:24px
+div 551,4003 44x44 [Quote Mark] bg:rgb(13, 42, 31) br:100px
+svg 563,4015 20x20
+div 551,4071 323x120 [Text]
+p 551,4071 323x120 "“Their advice was clear, practical, and focused on the needs of our bu" General Sans 20px/30px w400 ls-0.2px rgb(15, 27, 21)
+div 551,4207 323x72 [Person] p:24px 0px 0px gap:14px
+div 551,4233 44x44 [Avatar] bg:rgb(238, 249, 207) br:100px
+div 564,4248 18x14 [Initials]
+span 564,4246 18x17 "TR" Inter 14px/14px w600 lsnormal rgb(13, 42, 31)
+div 609,4231 265x48 [Name] gap:2px
+div 609,4231 265x24 [Name]
+p 609,4231 265x24 "Taylor R." Inter 16px/24px w500 ls-0.32px rgb(15, 27, 21)
+div 609,4257 265x22 [Role]
+p 609,4257 265x22 "Business Client" Inter 14px/21.7px w400 ls-0.28px rgb(92, 104, 98)
+div 926,3971 387x340 [Card/Testimonial]
+div 926,3971 387x340 [Default] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:32px
+div 958,4003 323x188 [Quote] gap:24px
+div 958,4003 44x44 [Quote Mark] bg:rgb(13, 42, 31) br:100px
+svg 970,4015 20x20
+div 958,4071 323x120 [Text]
+p 958,4071 323x120 "“I appreciated the thoughtful approach and the time taken to answer my" General Sans 20px/30px w400 ls-0.2px rgb(15, 27, 21)
+div 958,4207 323x72 [Person] p:24px 0px 0px gap:14px
+div 958,4233 44x44 [Avatar] bg:rgb(238, 249, 207) br:100px
+div 969,4248 21x14 [Initials]
+span 969,4246 21x17 "ML" Inter 14px/14px w600 lsnormal rgb(13, 42, 31)
+div 1016,4231 265x48 [Name] gap:2px
+div 1016,4231 265x24 [Name]
+p 1016,4231 265x24 "Morgan L." Inter 16px/24px w500 ls-0.32px rgb(15, 27, 21)
+div 1016,4257 265x22 [Role]
+p 1016,4257 265x22 "Individual Client" Inter 14px/21.7px w400 ls-0.28px rgb(92, 104, 98)
+div 0,4423 1425x855 [Meet the Team] p:0px 40px 112px
+div 112,4423 1200x743 [Container] gap:56px
+div 112,4423 1200x230 [Header]
+div 112,4423 720x230 [Heading] gap:18px
+div 112,4423 163x30 [Eyebrow]
+div 112,4423 163x30 [On Light] bg:rgb(255, 255, 255) br:100px p:8px 14px gap:8px
+div 126,4435 6x6 [Dot] bg:rgb(28, 69, 53) br:100px
+div 140,4431 121x14 [Text]
+p 140,4431 121x14 "Meet the Team" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+h2 112,4471 720x106 "Experienced minds. Personal attention." General Sans 48px/52.8px w500 ls-1.44px rgb(15, 27, 21)
+p 112,4595 720x58 "Our team brings careful analysis, practical thinking, and a commitment" Inter 18px/28.8px w400 ls-0.36px rgb(92, 104, 98)
+div 1083,4605 229x48 [Button]
+a 1083,4605 229x48 [Outline Dark] bg:rgb(255, 255, 255) br:100px p:6px 6px 6px 22px gap:14px
+div 1105,4621 151x15 [Label]
+span 1105,4619 151x18 "Meet Our Legal Team" Inter 15px/15px w600 ls-0.15px rgb(13, 42, 31)
+div 1270,4611 36x36 [Badge] bg:rgba(13, 42, 31, 0.07) br:100px
+div 1284,4625 8x8 [Dot] bg:rgb(28, 69, 53) br:100px
+div 112,4709 1200x458 [Grid] gap:20px
+div 112,4709 285x458 [Card/Team]
+div 112,4709 285x458 [Compact] bg:rgb(255, 255, 255) br:28px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:10px
+div 122,4719 265x300 [Photo Wrap] bg:rgb(242, 244, 240) br:20px
+div 122,4719 265x300 [Photo]
+img 122,4719 265x300 fit:cover
+div 122,5019 265x116 [Info] p:20px 14px 14px gap:8px
+div 136,5039 237x14 [Role]
+p 136,5039 237x14 "Managing Attorney" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+div 136,5061 237x30 [Name]
+h3 136,5061 237x30 "Alex Morgan" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 136,5099 237x22 [Focus]
+p 136,5099 237x22 "Business and civil matters" Inter 14px/21.7px w400 ls-0.28px rgb(92, 104, 98)
+div 417,4709 285x458 [Card/Team]
+div 417,4709 285x458 [Compact] bg:rgb(255, 255, 255) br:28px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:10px
+div 427,4719 265x300 [Photo Wrap] bg:rgb(242, 244, 240) br:20px
+div 427,4719 265x300 [Photo]
+img 427,4719 265x300 fit:cover
+div 427,5019 265x116 [Info] p:20px 14px 14px gap:8px
+div 441,5039 237x14 [Role]
+p 441,5039 237x14 "Family Law Attorney" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+div 441,5061 237x30 [Name]
+h3 441,5061 237x30 "Jamie Carter" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 441,5099 237x22 [Focus]
+p 441,5099 237x22 "Family and relationship matters" Inter 14px/21.7px w400 ls-0.28px rgb(92, 104, 98)
+div 722,4709 285x458 [Card/Team]
+div 722,4709 285x458 [Compact] bg:rgb(255, 255, 255) br:28px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:10px
+div 732,4719 265x300 [Photo Wrap] bg:rgb(242, 244, 240) br:20px
+div 732,4719 265x300 [Photo]
+img 732,4719 265x300 fit:cover
+div 732,5019 265x138 [Info] p:20px 14px 14px gap:8px
+div 746,5039 237x14 [Role]
+p 746,5039 237x14 "Litigation Attorney" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+div 746,5061 237x30 [Name]
+h3 746,5061 237x30 "Riley Bennett" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 746,5099 237x43 [Focus]
+p 746,5099 237x43 "Disputes and courtroom representation" Inter 14px/21.7px w400 ls-0.28px rgb(92, 104, 98)
+div 1027,4709 285x458 [Card/Team]
+div 1027,4709 285x458 [Compact] bg:rgb(255, 255, 255) br:28px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:10px
+div 1037,4719 265x300 [Photo Wrap] bg:rgb(242, 244, 240) br:20px
+div 1037,4719 265x300 [Photo]
+img 1037,4719 265x300 fit:cover
+div 1037,5019 265x116 [Info] p:20px 14px 14px gap:8px
+div 1051,5039 237x14 [Role]
+p 1051,5039 237x14 "Estate Planning Attorney" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+div 1051,5061 237x30 [Name]
+h3 1051,5061 237x30 "Casey Brooks" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 1051,5099 237x22 [Focus]
+p 1051,5099 237x22 "Wills and future planning" Inter 14px/21.7px w400 ls-0.28px rgb(92, 104, 98)
+div 0,5278 1425x674 [Why Choose] p:0px 40px 112px
+div 112,5278 1200x562 [Container] gap:64px
+div 112,5278 516x562 [Intro] gap:32px
+div 112,5278 516x230 [Heading] gap:18px
+div 112,5278 208x30 [Eyebrow]
+div 112,5278 208x30 [On Light] bg:rgb(255, 255, 255) br:100px p:8px 14px gap:8px
+div 126,5291 6x6 [Dot] bg:rgb(28, 69, 53) br:100px
+div 140,5286 166x14 [Text]
+p 140,5286 166x14 "Why Choose LAWYER" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+h2 112,5327 516x106 "Legal support that puts clarity first." General Sans 48px/52.8px w500 ls-1.44px rgb(15, 27, 21)
+p 112,5450 516x58 "Every matter receives focused attention, honest explanations, and a pl" Inter 18px/28.8px w400 ls-0.36px rgb(92, 104, 98)
+div 112,5540 516x300 [Photo] br:28px
+img 112,5540 516x300 br:28px fit:cover
+div 693,5278 620x491 [Grid] gap:20px
+div 693,5278 300x236 [Card/Feature]
+div 693,5278 300x236 [Light] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:28px gap:22px
+div 721,5306 48x48 [Icon Box] bg:rgb(238, 249, 207) br:14px
+svg 733,5318 24x24
+div 721,5376 244x110 [Text] gap:8px
+div 721,5376 244x25 [Title]
+h4 721,5376 244x25 "Clear Communication" General Sans 19px/24.7px w500 ls-0.19px rgb(15, 27, 21)
+div 721,5409 244x77 [Description]
+p 721,5409 244x77 "We explain legal concepts in straightforward language and keep you upd" Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 1013,5278 300x236 [Card/Feature]
+div 1013,5278 300x236 [Light] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:28px gap:22px
+div 1041,5306 48x48 [Icon Box] bg:rgb(238, 249, 207) br:14px
+svg 1053,5318 24x24
+div 1041,5376 244x110 [Text] gap:8px
+div 1041,5376 244x25 [Title]
+h4 1041,5376 244x25 "A Personal Approach" General Sans 19px/24.7px w500 ls-0.19px rgb(15, 27, 21)
+div 1041,5409 244x77 [Description]
+p 1041,5409 244x77 "We take time to understand your goals, concerns, and circumstances." Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 693,5534 300x236 [Card/Feature]
+div 693,5534 300x236 [Light] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:28px gap:22px
+div 721,5562 48x48 [Icon Box] bg:rgb(238, 249, 207) br:14px
+svg 733,5574 24x24
+div 721,5632 244x110 [Text] gap:8px
+div 721,5632 244x25 [Title]
+h4 721,5632 244x25 "Careful Preparation" General Sans 19px/24.7px w500 ls-0.19px rgb(15, 27, 21)
+div 721,5665 244x77 [Description]
+p 721,5665 244x77 "We review the details and approach each matter with discipline and att" Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 1013,5534 300x236 [Card/Feature]
+div 1013,5534 300x236 [Light] bg:rgb(255, 255, 255) br:24px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:28px gap:22px
+div 1041,5562 48x48 [Icon Box] bg:rgb(238, 249, 207) br:14px
+svg 1053,5574 24x24
+div 1041,5632 244x110 [Text] gap:8px
+div 1041,5632 244x25 [Title]
+h4 1041,5632 244x25 "Practical Strategy" General Sans 19px/24.7px w500 ls-0.19px rgb(15, 27, 21)
+div 1041,5665 244x77 [Description]
+p 1041,5665 244x77 "We discuss realistic options and help you make informed decisions." Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 0,5952 1425x630 [FAQ] p:0px 40px 112px
+div 112,5952 1200x518 [Container] gap:64px
+div 112,5952 454x306 [Intro] gap:28px
+div 112,5952 454x230 [Heading] gap:18px
+div 112,5952 71x30 [Eyebrow]
+div 112,5952 71x30 [On Light] bg:rgb(255, 255, 255) br:100px p:8px 14px gap:8px
+div 126,5964 6x6 [Dot] bg:rgb(28, 69, 53) br:100px
+div 140,5960 29x14 [Text]
+p 140,5960 29x14 "FAQ" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+h2 112,6000 454x106 "Frequently asked questions" General Sans 48px/52.8px w500 ls-1.44px rgb(15, 27, 21)
+p 112,6124 454x58 "Straight answers to the questions we hear most often. If yours isn’t h" Inter 18px/28.8px w400 ls-0.36px rgb(92, 104, 98)
+div 112,6210 208x48 [Button]
+a 112,6210 208x48 [Dark] bg:rgb(13, 42, 31) br:100px sh:rgba(13, 42, 31, 0.1) 0px 1px 2px 0px p:6px 6px 6px 22px gap:14px
+div 134,6226 130x15 [Label]
+span 134,6224 130x18 "Ask Us a Question" Inter 15px/15px w600 ls-0.15px rgb(255, 255, 255)
+div 278,6216 36x36 [Badge] bg:rgb(213, 245, 123) br:100px
+div 292,6230 8x8 [Dot] bg:rgb(13, 42, 31) br:100px
+div 631,5952 682x518 [Accordion] gap:10px
+div 631,5952 682x78 [FAQ/Item]
+div 631,5952 682x78 [Closed] bg:rgb(255, 255, 255) br:20px p:22px 24px gap:14px
+div 655,5974 634x34 [Question] gap:16px
+div 655,5979 584x25 [Question]
+h4 655,5979 584x25 "How do I book an initial consultation?" General Sans 19px/24.7px w500 ls-0.19px rgb(15, 27, 21)
+div 1254,5974 34x34 [Toggle] bg:rgb(238, 249, 207) br:100px
+svg 1263,5983 16x16
+div 631,6040 682x78 [FAQ/Item]
+div 631,6040 682x78 [Closed] bg:rgb(255, 255, 255) br:20px p:22px 24px gap:14px
+div 655,6062 634x34 [Question] gap:16px
+div 655,6067 584x25 [Question]
+h4 655,6067 584x25 "What should I bring to the first meeting?" General Sans 19px/24.7px w500 ls-0.19px rgb(15, 27, 21)
+div 1254,6062 34x34 [Toggle] bg:rgb(238, 249, 207) br:100px
+svg 1263,6071 16x16
+div 631,6128 682x78 [FAQ/Item]
+div 631,6128 682x78 [Closed] bg:rgb(255, 255, 255) br:20px p:22px 24px gap:14px
+div 655,6150 634x34 [Question] gap:16px
+div 655,6155 584x25 [Question]
+h4 655,6155 584x25 "How are legal fees determined?" General Sans 19px/24.7px w500 ls-0.19px rgb(15, 27, 21)
+div 1254,6150 34x34 [Toggle] bg:rgb(238, 249, 207) br:100px
+svg 1263,6159 16x16
+div 631,6216 682x78 [FAQ/Item]
+div 631,6216 682x78 [Closed] bg:rgb(255, 255, 255) br:20px p:22px 24px gap:14px
+div 655,6238 634x34 [Question] gap:16px
+div 655,6243 584x25 [Question]
+h4 655,6243 584x25 "Will my information remain confidential?" General Sans 19px/24.7px w500 ls-0.19px rgb(15, 27, 21)
+div 1254,6238 34x34 [Toggle] bg:rgb(238, 249, 207) br:100px
+svg 1263,6247 16x16
+div 631,6304 682x78 [FAQ/Item]
+div 631,6304 682x78 [Closed] bg:rgb(255, 255, 255) br:20px p:22px 24px gap:14px
+div 655,6326 634x34 [Question] gap:16px
+div 655,6331 584x25 [Question]
+h4 655,6331 584x25 "How long will my matter take?" General Sans 19px/24.7px w500 ls-0.19px rgb(15, 27, 21)
+div 1254,6326 34x34 [Toggle] bg:rgb(238, 249, 207) br:100px
+svg 1263,6335 16x16
+div 631,6392 682x78 [FAQ/Item]
+div 631,6392 682x78 [Closed] bg:rgb(255, 255, 255) br:20px p:22px 24px gap:14px
+div 655,6414 634x34 [Question] gap:16px
+div 655,6419 584x25 [Question]
+h4 655,6419 584x25 "Does submitting this form make you my lawyer?" General Sans 19px/24.7px w500 ls-0.19px rgb(15, 27, 21)
+div 1254,6414 34x34 [Toggle] bg:rgb(238, 249, 207) br:100px
+svg 1263,6423 16x16
+div 0,6582 1425x817 [Latest Insights] p:0px 40px 112px
+div 112,6582 1200x705 [Container] gap:56px
+div 112,6582 1200x154 [Header]
+div 112,6582 720x154 [Heading] gap:18px
+div 112,6582 173x30 [Eyebrow]
+div 112,6582 173x30 [On Light] bg:rgb(255, 255, 255) br:100px p:8px 14px gap:8px
+div 126,6594 6x6 [Dot] bg:rgb(28, 69, 53) br:100px
+div 140,6590 131x14 [Text]
+p 140,6590 131x14 "Latest Insights" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+h2 112,6630 720x106 "Legal knowledge for everyday decisions." General Sans 48px/52.8px w500 ls-1.44px rgb(15, 27, 21)
+div 1117,6688 196x48 [Button]
+a 1117,6688 196x48 [Outline Dark] bg:rgb(255, 255, 255) br:100px p:6px 6px 6px 22px gap:14px
+div 1139,6704 118x15 [Label]
+span 1139,6702 118x18 "Read All Insights" Inter 15px/15px w600 ls-0.15px rgb(13, 42, 31)
+div 1270,6694 36x36 [Badge] bg:rgba(13, 42, 31, 0.07) br:100px
+div 1284,6708 8x8 [Dot] bg:rgb(28, 69, 53) br:100px
+div 112,6792 1200x495 [Grid] gap:20px
+div 112,6792 387x495 [Card/Article]
+a 112,6792 387x495 [Default] bg:rgb(255, 255, 255) br:28px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:10px
+div 122,6802 367x230 [Image Wrap] bg:rgb(242, 244, 240) br:20px
+div 122,6802 367x230 [Image]
+img 122,6802 367x230 fit:cover
+div 136,6816 134x28 [Category] bg:rgb(255, 255, 255) br:100px p:7px 12px
+div 148,6823 110x14 [Category]
+p 148,6823 110x14 "Business Law" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+div 122,7032 367x219 [Info] p:22px 14px 14px gap:12px
+div 136,7054 339x60 [Title]
+h3 136,7054 339x60 "Five Contract Details Every Small Business Should Review" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 136,7126 339x51 [Excerpt]
+p 136,7126 339x51 "A practical look at terms that can shape expectations, responsibilitie" Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 136,7189 339x48 [Footer] p:16px 0px 0px
+div 136,7210 274x22 [Meta] gap:8px
+svg 136,7213 16x16
+div 160,7210 250x22 [Meta]
+p 160,7210 250x22 "5 min read · By LAWYER Editorial Team" Inter 14px/21.7px w400 ls-0.28px rgb(92, 104, 98)
+div 443,7205 32x32 [Badge] bg:rgb(238, 249, 207) br:100px
+div 456,7218 6x6 [Dot] bg:rgb(13, 42, 31) br:100px
+div 519,6792 387x495 [Card/Article]
+a 519,6792 387x495 [Default] bg:rgb(255, 255, 255) br:28px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:10px
+div 529,6802 367x230 [Image Wrap] bg:rgb(242, 244, 240) br:20px
+div 529,6802 367x230 [Image]
+img 529,6802 367x230 fit:cover
+div 543,6816 114x28 [Category] bg:rgb(255, 255, 255) br:100px p:7px 12px
+div 555,6823 90x14 [Category]
+p 555,6823 90x14 "Family Law" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+div 529,7032 367x245 [Info] p:22px 14px 14px gap:12px
+div 543,7054 339x60 [Title]
+h3 543,7054 339x60 "Preparing for a Family Law Consultation" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 543,7126 339x77 [Excerpt]
+p 543,7126 339x77 "Simple ways to organize your documents, priorities, and questions befo" Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 543,7215 339x48 [Footer] p:16px 0px 0px
+div 543,7236 274x22 [Meta] gap:8px
+svg 543,7239 16x16
+div 567,7236 250x22 [Meta]
+p 567,7236 250x22 "5 min read · By LAWYER Editorial Team" Inter 14px/21.7px w400 ls-0.28px rgb(92, 104, 98)
+div 850,7231 32x32 [Badge] bg:rgb(238, 249, 207) br:100px
+div 863,7244 6x6 [Dot] bg:rgb(13, 42, 31) br:100px
+div 926,6792 387x495 [Card/Article]
+a 926,6792 387x495 [Default] bg:rgb(255, 255, 255) br:28px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:10px
+div 936,6802 367x230 [Image Wrap] bg:rgb(242, 244, 240) br:20px
+div 936,6802 367x230 [Image]
+img 936,6802 367x230 fit:cover
+div 950,6816 160x28 [Category] bg:rgb(255, 255, 255) br:100px p:7px 12px
+div 962,6823 136x14 [Category]
+p 962,6823 136x14 "Estate Planning" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+div 936,7032 367x245 [Info] p:22px 14px 14px gap:12px
+div 950,7054 339x60 [Title]
+h3 950,7054 339x60 "Estate Planning: What to Think About Before You Begin" General Sans 24px/30px w500 ls-0.36px rgb(15, 27, 21)
+div 950,7126 339x77 [Excerpt]
+p 950,7126 339x77 "Understand the key decisions involved in planning for the future, from" Inter 16px/25.6px w400 ls-0.32px rgb(92, 104, 98)
+div 950,7215 339x48 [Footer] p:16px 0px 0px
+div 950,7236 274x22 [Meta] gap:8px
+svg 950,7239 16x16
+div 974,7236 250x22 [Meta]
+p 974,7236 250x22 "5 min read · By LAWYER Editorial Team" Inter 14px/21.7px w400 ls-0.28px rgb(92, 104, 98)
+div 1256,7231 32x32 [Badge] bg:rgb(238, 249, 207) br:100px
+div 1269,7244 6x6 [Dot] bg:rgb(13, 42, 31) br:100px
+div 0,7399 1425x148 [Marquee] bg:rgb(213, 245, 123) p:30px 0px
+div 0,7429 1425x88 [Ticker] p:8px 0px gap:40px
+div -37,7437 365x72 [JUSTICE] gap:40px
+span -37,7427 285x90 "JUSTICE" General Sans 72px/72px w500 ls-2.16px rgb(13, 42, 31)
+svg 288,7453 40x40
+div 368,7437 368x72 [CLARITY] gap:40px
+span 368,7427 288x90 "CLARITY" General Sans 72px/72px w500 ls-2.16px rgb(13, 42, 31)
+svg 697,7453 40x40
+div 777,7437 301x72 [TRUST] gap:40px
+span 777,7427 221x90 "TRUST" General Sans 72px/72px w500 ls-2.16px rgb(13, 42, 31)
+svg 1038,7453 40x40
+div 1118,7437 465x72 [ADVOCACY] gap:40px
+span 1118,7427 385x90 "ADVOCACY" General Sans 72px/72px w500 ls-2.16px rgb(13, 42, 31)
+svg 1543,7453 40x40
+div 1623,7437 440x72 [GUIDANCE] gap:40px
+span 1623,7427 360x90 "GUIDANCE" General Sans 72px/72px w500 ls-2.16px rgb(13, 42, 31)
+svg 2023,7453 40x40
+div 0,7547 1425x569 [Contact CTA] p:112px 40px 0px
+div 112,7659 1200x457 [Section/CTA Banner]
+div 112,7659 1200x457 [Desktop] bg:rgb(13, 42, 31) br:36px p:96px 48px
+div 112,7659 1200x457 [Grid Pattern]
+svg 112,7659 1200x457
+div 772,7439 720x620 [Glow] bi:radial-gradient(50% 50%, rgba(213, 245, 123, 0.22) 0%, rgba(213, 245, 123, 0) 100%)
+div 332,7755 760x265 [Content] gap:22px
+div 638,7755 148x30 [Eyebrow]
+div 638,7755 148x30 [On Dark] bg:rgb(24, 57, 44) br:100px p:8px 14px gap:8px
+div 652,7767 6x6 [Dot] bg:rgb(213, 245, 123) br:100px
+div 666,7763 106x14 [Text]
+p 666,7763 106x14 "Get in touch" Inter 12px/14.4px w600 ls1.68px rgb(213, 245, 123) uppercase
+div 332,7807 760x53 [Title]
+h2 332,7807 760x53 "Let’s talk about your next step." General Sans 48px/52.8px w500 ls-1.44px rgb(255, 255, 255) center
+div 412,7882 600x58 [Text]
+p 412,7882 600x58 "Share a brief overview of your legal question. We’ll get back to you t" Inter 18px/28.8px w400 ls-0.36px rgba(255, 255, 255, 0.68) center
+div 601,7962 223x58 [Action] p:10px 0px 0px
+div 601,7972 223x48 [Button]
+a 601,7972 223x48 [Primary] bg:rgb(213, 245, 123) br:100px sh:rgba(13, 42, 31, 0.1) 0px 1px 2px 0px p:6px 6px 6px 22px gap:14px
+div 623,7988 145x15 [Label]
+span 623,7986 145x18 "Start a Conversation" Inter 15px/15px w600 ls-0.15px rgb(13, 42, 31)
+div 782,7978 36x36 [Badge] bg:rgb(13, 42, 31) br:100px
+div 796,7992 8x8 [Dot] bg:rgb(213, 245, 123) br:100px
+div 0,8116 1425x875 [Contact Form] p:112px 40px
+div 112,8228 1200x651 [Container] gap:64px
+div 112,8228 452x651 [Info] gap:32px
+div 112,8228 452x258 [Heading] gap:18px
+div 112,8228 113x30 [Eyebrow]
+div 112,8228 113x30 [On Light] bg:rgb(255, 255, 255) br:100px p:8px 14px gap:8px
+div 126,8240 6x6 [Dot] bg:rgb(28, 69, 53) br:100px
+div 140,8236 71x14 [Text]
+p 140,8236 71x14 "Contact" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+h2 112,8276 452x106 "Tell Us How We Can Help" General Sans 48px/52.8px w500 ls-1.44px rgb(15, 27, 21)
+p 112,8400 452x86 "Share a brief, non-confidential overview. We’ll review your inquiry an" Inter 18px/28.8px w400 ls-0.36px rgb(92, 104, 98)
+div 112,8518 452x360 [Details] gap:12px
+div 112,8518 452x76 [Phone] bg:rgb(255, 255, 255) br:20px p:16px 18px gap:16px
+div 130,8534 44x44 [Icon] bg:rgb(238, 249, 207) br:14px
+svg 142,8546 20x20
+div 190,8536 356x40 [Text] gap:2px
+p 190,8536 356x14 "Phone" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+a 190,8555 132x19 "+1 (212) 555-0186" Inter 16px/24px w500 ls-0.32px rgb(92, 104, 98)
+div 112,8606 452x76 [Email] bg:rgb(255, 255, 255) br:20px p:16px 18px gap:16px
+div 130,8622 44x44 [Icon] bg:rgb(238, 249, 207) br:14px
+svg 142,8634 20x20
+div 190,8624 356x40 [Text] gap:2px
+p 190,8624 356x14 "Email" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+a 190,8643 185x19 "hello@lawyer-demo.com" Inter 16px/24px w500 ls-0.32px rgb(92, 104, 98)
+div 112,8694 452x96 [Office] bg:rgb(255, 255, 255) br:20px p:16px 18px gap:16px
+div 130,8720 44x44 [Icon] bg:rgb(238, 249, 207) br:14px
+svg 142,8732 20x20
+div 190,8710 356x64 [Text] gap:2px
+p 190,8710 356x14 "Office" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+p 190,8726 356x48 "125 Madison Avenue, Suite 800, New York, NY 10016" Inter 16px/24px w500 ls-0.32px rgb(15, 27, 21)
+div 112,8802 452x76 [Hours] bg:rgb(255, 255, 255) br:20px p:16px 18px gap:16px
+div 130,8818 44x44 [Icon] bg:rgb(238, 249, 207) br:14px
+svg 142,8830 20x20
+div 190,8820 356x40 [Text] gap:2px
+p 190,8820 356x14 "Hours" Inter 12px/14.4px w600 ls1.68px rgb(28, 69, 53) uppercase
+p 190,8837 356x24 "Monday–Friday, 9:00 AM–5:30 PM" Inter 16px/24px w500 ls-0.32px rgb(15, 27, 21)
+form 629,8228 684x595 [Inquiry Form] bg:rgb(255, 255, 255) br:32px sh:rgba(13, 42, 31, 0.04) 0px 1px 2px 0px, rgba(13, 42, 31, 0.08) 0px 8px 24px -8px p:36px gap:18px
+div 665,8264 612x77 [Row] gap:16px
+label 665,8264 298x77 [Full Name] gap:8px
+span 665,8264 66x17 "Full Name" Inter 14px/16.8px w500 lsnormal rgb(15, 27, 21)
+div 665,8288 298x52 bg:rgb(242, 244, 240) br:14px p:0px 16px
+input 681,8288 266x52
+label 979,8264 298x77 [Email Address] gap:8px
+span 979,8264 95x17 "Email Address" Inter 14px/16.8px w500 lsnormal rgb(15, 27, 21)
+div 979,8288 298x52 bg:rgb(242, 244, 240) br:14px p:0px 16px
+input 995,8288 266x52
+div 665,8358 612x77 [Row] gap:16px
+label 665,8358 298x77 [Phone (Optional)] gap:8px
+span 665,8358 113x17 "Phone (Optional)" Inter 14px/16.8px w500 lsnormal rgb(15, 27, 21)
+div 665,8383 298x52 bg:rgb(242, 244, 240) br:14px p:0px 16px
+input 681,8383 266x52
+label 979,8358 298x77 [Area of Law] gap:8px
+span 979,8358 80x17 "Area of Law" Inter 14px/16.8px w500 lsnormal rgb(15, 27, 21)
+div 979,8383 298x52 bg:rgb(242, 244, 240) br:14px p:0px 16px 0px 0px
+select 979,8383 282x52 p:0px 16px
+label 665,8453 612x77 [Preferred Contact Method] gap:8px
+span 665,8453 175x17 "Preferred Contact Method" Inter 14px/16.8px w500 lsnormal rgb(15, 27, 21)
+div 665,8478 612x52 bg:rgb(242, 244, 240) br:14px p:0px 16px 0px 0px
+select 665,8478 596x52 p:0px 16px
+label 665,8548 612x165 [Brief Message] gap:8px
+span 665,8548 97x17 "Brief Message" Inter 14px/16.8px w500 lsnormal rgb(15, 27, 21)
+div 665,8573 612x140 bg:rgb(242, 244, 240) br:14px
+textarea 665,8573 612x140 p:14px 16px
+div 665,8731 612x56 [Submit]
+button 665,8731 612x56 [Default] bg:rgb(13, 42, 31) br:100px p:6px 6px 6px 24px gap:14px
+div 907,8751 92x15 [Label]
+span 907,8749 92x18 "Send Inquiry" Inter 15px/15px w600 lsnormal rgb(255, 255, 255)
+div 1012,8739 40x40 [Badge] bg:rgb(213, 245, 123) br:100px
+div 1028,8755 8x8 [Dot] bg:rgb(13, 42, 31) br:100px
+svg 0,900 1200x700
+span 1288,438 87x23 "Edit Content" Inter Variable UI 12px/normal w450 lsnormal rgb(255, 255, 255) bg:rgba(34, 34, 34, 0.8) br:8px sh:rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(0, 0, 0, 0.05) 0px 1px 0px 0px, rgba(255, 255, 255, 0.15) 0px 0px 0px 1px p:4px 8px bf:blur(10px) op:0 pos:fixed
+button 1385,435 30x30 bg:rgba(34, 34, 34, 0.8) br:15px sh:rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(0, 0, 0, 0.05) 0px 1px 0px 0px, rgba(255, 255, 255, 0.15) 0px 0px 0px 1px bf:blur(10px)
+svg 1393,443 14x14
