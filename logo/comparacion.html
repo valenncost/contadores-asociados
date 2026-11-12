@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Isotipo CA: actual y propuestas</title>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@500,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<style>
+  body { margin: 0; padding: 40px; background: #F3F6FA; color: #0B1B2E; font: 400 15px/1.5 Inter, sans-serif; }
+  h1 { font: 500 34px/1.1 "General Sans", sans-serif; letter-spacing: -.03em; margin: 0 0 6px; }
+  .sub { color: #5B6B7C; margin: 0 0 28px; }
+  .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .col { background: #fff; border-radius: 24px; padding: 22px; box-shadow: 0 8px 24px -8px rgba(0, 26, 61, .1); display: flex; flex-direction: column; gap: 16px; }
+  .col h2 { font: 600 12px/1.2 Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #00295D; margin: 0; }
+  .col h2 span { color: #5B6B7C; font-weight: 500; letter-spacing: 0; text-transform: none; font-size: 13px; margin-left: 6px; }
+  .barra { background: #001A3D; border-radius: 16px; padding: 16px 18px; display: flex; align-items: center; gap: 10px; }
+  .chip { width: 36px; height: 36px; border-radius: 11px; background: #fff; display: grid; place-items: center; }
+  .chip img { width: 25px; height: 25px; object-fit: contain; }
+  .nombre { font: 600 19px/1 "General Sans", sans-serif; color: #fff; letter-spacing: -.01em; }
+  .nombre b { color: #7CC8FF; font-weight: 600; }
+  .lamina { height: 300px; border-radius: 24px; display: grid; place-items: center; background:
+    radial-gradient(60% 50% at 80% 12%, rgba(255, 255, 255, .22), transparent 70%),
+    linear-gradient(to right, rgba(255, 255, 255, .06) 1px, transparent 1px) 0 0 / 60px 60px,
+    linear-gradient(to bottom, rgba(255, 255, 255, .06) 1px, transparent 1px) 0 0 / 60px 60px,
+    linear-gradient(155deg, #00295D 0%, #0058B0 55%, #0089E7 100%); }
+  .lamina img { height: 186px; width: auto; filter: drop-shadow(0 20px 34px rgba(0, 20, 60, .35)); }
+  .claro { height: 190px; border-radius: 20px; background: #F3F6FA; display: grid; place-items: center; }
+  .claro img { height: 130px; width: auto; }
+  .chicos { display: flex; align-items: flex-end; gap: 18px; padding: 4px 2px; }
+  .chicos img { object-fit: contain; }
+  .chicos small { color: #5B6B7C; margin-left: auto; }
+</style>
+</head>
+<body>
+<h1>Isotipo "CA": actual y dos propuestas</h1>
+<p class="sub">Misma idea (la C atrás, la A encimada), redibujada en vector, sin contorno y con los dos azules del nombre.</p>
+<div class="cols">
+  <div class="col">
+    <h2>Actual <span>imagen con contorno</span></h2>
+    <div class="barra"><span class="chip"><img src="../../../sitios/contadores-asociados/assets/isotipo.png" alt=""></span><span class="nombre">Contadores <b>Asociados</b></span></div>
+    <div class="lamina"><img src="../../../sitios/contadores-asociados/assets/isotipo-blanco.png" alt=""></div>
+    <div class="claro"><img src="../../../sitios/contadores-asociados/assets/isotipo.png" alt=""></div>
+    <div class="chicos"><img src="../../../sitios/contadores-asociados/assets/isotipo.png" width="16" height="16" alt=""><img src="../../../sitios/contadores-asociados/assets/isotipo.png" width="32" height="32" alt=""><img src="../../../sitios/contadores-asociados/assets/isotipo.png" width="64" height="64" alt=""><small>16 · 32 · 64 px</small></div>
+  </div>
+  <div class="col">
+    <h2>Propuesta A <span>clásica, más cercana al actual</span></h2>
+    <div class="barra"><span class="chip"><img src="georgia/isotipo-nuevo.svg" alt=""></span><span class="nombre">Contadores <b>Asociados</b></span></div>
+    <div class="lamina"><img src="georgia/isotipo-nuevo-claro.svg" alt=""></div>
+    <div class="claro"><img src="georgia/isotipo-nuevo.svg" alt=""></div>
+    <div class="chicos"><img src="georgia/isotipo-nuevo.svg" width="16" height="16" alt=""><img src="georgia/isotipo-nuevo.svg" width="32" height="32" alt=""><img src="georgia/isotipo-nuevo.svg" width="64" height="64" alt=""><small>16 · 32 · 64 px</small></div>
+  </div>
+  <div class="col">
+    <h2>Propuesta B <span>más fina y elegante</span></h2>
+    <div class="barra"><span class="chip"><img src="palatino/isotipo-nuevo.svg" alt=""></span><span class="nombre">Contadores <b>Asociados</b></span></div>
+    <div class="lamina"><img src="palatino/isotipo-nuevo-claro.svg" alt=""></div>
+    <div class="claro"><img src="palatino/isotipo-nuevo.svg" alt=""></div>
+    <div class="chicos"><img src="palatino/isotipo-nuevo.svg" width="16" height="16" alt=""><img src="palatino/isotipo-nuevo.svg" width="32" height="32" alt=""><img src="palatino/isotipo-nuevo.svg" width="64" height="64" alt=""><small>16 · 32 · 64 px</small></div>
+  </div>
+</div>
+</body>
+</html>
